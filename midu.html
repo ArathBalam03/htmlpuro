@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8"> <!-- codificacion -->
+    <meta name="viewport" content="width=device-width">
+    <title>Portfolio de Arath - Ingeniero de Software con 1 año de experiencia</title>
+
+    <meta name="description" content="Portfolio de Arath, Ingeniero de Software con mas de 15 años de experiencia">
+
+    <!-- OPEN GRAPH  https://www.opengraph.xyz/ ej:https://www.eldiario.es/-->
+    <meta property="og:title" content="Portfolio de Arath">
+    <meta property="og:description"
+        content="Portfolio de Arath, Ingeniero de Software con mas de 15 años de experiencia">
+    <meta property="og:image" content="/images/yo.jpg">
+    <meta property="og:image:alt" content="Foto de Arath con su perro">
+
+    <link rel="alternate" href="https://arath-portfolio/en" hreflang="es-MX" />
+    <link rel="canonica" href="https://arath-portfolio">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#317EFB">
+
+    <link rel="icon" href="images/jpg" href="/images/yo.jpg">
+
+    <style>
+        body {
+            background-color: #82bfda;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Porfolio de Arath</h1>
+
+        <!-- <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8aryHZ8Z9WY?si=Jo" frameborder="0"></iframe> -->
+
+        <nav>
+            <a href="#experiencia">Experiencia</a> <!-- enlaces internos -->
+            <a href="#proyectos">Proyectos</a>
+            <a href="http://twitch.tv/midudev" target="_blank" rel="noreferrer">twitch</a>
+        </nav>
+    </header>
+
+    <!-- <video controls src="https://filesamples.com/samples/video/mp4/sample_960x400_ocean_with_audio.mp4"></video> -->
+
+    <audio controls src="https://download.samplelib.com/mp3/sample-15s.mp3"></audio>
+
+    <video autoplay loop poster muted
+        src="https://filesamples.com/samples/video/mp4/sample_960x400_ocean_with_audio.mp4"></video>
+
+    <dialog id="dialog">
+        <h1>Sabias que puedes abrir una modal asi?</h1>
+        <p>Y es totalmente nativo</p>
+        <button id="hide">Cerrar modal</button>
+    </dialog>
+
+    <button id="show">Ver mas Informacion</button>
+
+    <script>
+        window.show.addEventListener('click', () => {
+            window.dialog.showModal();
+        });
+        window.hide.addEventListener('click', () => {
+            window.dialog.close();
+        });
+    </script>
+
+    <main>
+        <p>+15 años de experiencia como <strong>Ingeniero de Software</strong>. Creador y divulgador de programacion.
+        </p>
+
+        <h2 id="experiencia">Experiencia</h2>
+
+        <ul>
+            <li class="list-item">Adevinta - 2022</li>
+            <li class="list-item">Hubbi - 2020</li>
+            <li class="list-item">Nacencia - 2015</li>
+        </ul>
+
+        <a download="" href="images/yo.jpg">
+            <img id="photo-image" width="250" height="250" src="images/yo.jpg" alt="Foto de Arath con su perro"
+                title="Foto Arath">
+        </a>
+
+        <!-- <input type="text">
+            <input type="datetime-local">
+            <input type="color">
+            <input type="range"> -->
+        <!-- <br> -->
+
+        <h2 id="proyectos">Proyectos Realizados</h2>
+
+        <aside>
+            <header>
+                <h3>Mis tecnologias <span>favoritas</span></h3>
+            </header>
+            <!-- <ol type="1" reversed start="10"> -->
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Node.js</li>
+            </ol>
+        </aside>
+
+        <!-- <div role="">Haz clic aqui</div> -->
+        <button>
+            Haz clic aqui
+        </button>
+
+        <section>
+            <article>
+                <header>
+                    <h4>La pagina de tesla</h4>
+                    <!-- relacion de aspecto -->
+                    <img style="width:100%; aspect-ratio: 72/35;" loading="lazy" src="images/tesla.png"
+                        alt="Imagen de Tesla">
+                </header>
+                <p>Desarrollo de un sitio web Corporativo con una interfaz amigable y moderna.</p>
+                <footer> <small>Tecnologias utilizadas: HTML, CSS, JavaScript</small> </footer>
+            </article>
+
+            <article>
+                <header>
+                    <h4>Sitio Web Corporativo</h4>
+                </header>
+                <p>Desarrollo de un sitio web Corporativo con una interfaz amigable y moderna.</p>
+                <footer> <small>Tecnologias utilizadas: HTML, CSS, JavaScript</small> </footer>
+            </article>
+
+            <article>
+                <header>
+                    <h4>Sitio Web Corporativo</h4>
+                </header>
+                <p>Desarrollo de un sitio web Corporativo con una interfaz amigable y moderna.</p>
+                <footer> <small>Tecnologias utilizadas: HTML, CSS, JavaScript</small> </footer>
+            </article>
+
+        </section>
+
+        <section>
+            <h2>Preguntas Frecuentes</h2>
+
+            <details open>
+                <summary>Que estudios tienes?</summary>
+                <p>Estudie en la universidad UTM una ingenieria de Software durante 3 años</p>
+            </details>
+            <details>
+                <summary>Que tecnologias dominas?</summary>
+                <p>Domino HTML, CSS, JavaScript, Node.js, Python y Java</p>
+            </details>
+            <details>
+                <summary>Cuales son tus lenguajes favoritos</summary>
+                <p>Me encanta JavaScript, es un lenguaje muy versatil y con el que se puede hacer muchas cosas.</p>
+            </details>
+        </section>
+
+        <section>
+            <h2>Formulario de contacto</h2>
+
+            <form method="post" action="/">
+                <fieldset>
+                    <legend>Informacion personal</legend>
+                    <div>
+                        <label>Nombre:
+                            <input type="text" name="name" placeholder="Arath" required>
+                        </label>
+                    </div>
+
+                    <label>Email:
+                        <input type="email" name="email" placeholder="arath.balam@gamil.com" required>
+                    </label>
+                    <!-- <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" placeholder="Arath"> -->
+                </fieldset>
+
+                <fieldset>
+                    <legend>Información adicional</legend>
+
+                    <div>
+                        <label>Telefono:
+                            <input type="tel" name="name" placeholder="Arath" required pattern="[0-9]{9}">
+                        </label>
+                    </div>
+
+                    <label>Mensaje:
+                        <textarea name="message" rows="5" placeholder="Escribe tu mensaje aqui"></textarea>
+                    </label>
+
+                    <div>
+                        <button type="submit">Enviar</button>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Otros</legend>
+                    <div>
+                        <label for="why">Porque quieres contactar?</label>
+                        <select name="why" id="why">
+                            <option value="1">Trabajo</option>
+                            <option value="2">Duda</option>
+                            <option value="3">Mas Informacion</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="terms">Aceptas los terminos</label>
+                        <input type="checkbox" id="terms" name="terms" required>
+                    </div>
+
+                    <div>
+                        <datalist id="languages">
+                            <option value="JavaScript"></option>
+                            <option value="Python"></option>
+                            <option value="Java"></option>
+                            <option value="C#"></option>
+                        </datalist>
+                        <label>
+                            Con que lenguaje quieres que te ayude
+                            <input list="languages" name="language">
+                        </label>
+                    </div>
+                </fieldset>
+                <!-- <input type="submit" value="Enviar contacto"> -->
+                <button type="submit">Enviar contacto</button>
+            </form>
+        </section>
+    </main>
+
+
+    <footer>
+        copyright c 2023 - El Porfolio mas bello del mundo
+
+        <a href="mailto:arath.balam.cetina@gmail.com">Enviame un correo</a>
+        <a href="tel:9995035245">Llamar por telefono</a>
+        <a href="whatsapp://send?text=Hola Arath"></a>
+    </footer>
+
+</body>
+
+</html>
